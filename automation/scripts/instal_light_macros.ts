@@ -180,6 +180,8 @@ function timeToSeconds(hh: string, mm: string, ss: string): number {
     await HHInput.fill(timeValue.hh.toString());
     await MMInput.fill(timeValue.mm.toString());
     await SSInput.fill(timeValue.ss.toString());
+
+    await popupContainer.click();
   });
 
   // Шаг 6: выбор позиции (с начала / с конца)

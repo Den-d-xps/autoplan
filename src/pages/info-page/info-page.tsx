@@ -34,7 +34,7 @@ export const InfoPage = () => {
             AUTOPLAN
           </Typography>
           <Typography variant="body2" color="text.secondary">
-            v1.0.0
+            v1.0.1
           </Typography>
         </Box>
       </Stack>
